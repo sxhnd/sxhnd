@@ -10,11 +10,12 @@
 
 ---
 
-## What I'm into
+## What I'm interested in
 
-- 🤖 Robotics
 - 🧠 Machine learning
 - 🎲 Probability
+- 🤖 Robotics
+
 
 ## Featured projects
 
@@ -26,12 +27,13 @@
 ## Currently
 
 - Finishing the IK solver
-- Reading robotics and ML papers
+- learning Poker
 
 ## Outside of code
-- Manga (Favs are Kingdom, HxH, & OP)
-- Walks/Running
+- Manga/Anime (Kingdom, Vagabond, LOTGH)
+- Walking/Running
 - Music (Classical, UG, & Indie)
+- Touching up on my Farsi
 
 ---
 
